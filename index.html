@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Understanding WPS Salary Payments and Balance Alerts in the UAE</title>
+<meta name="description" content="How WPS salary payments work in the UAE, why balance alerts matter, and a simple payday routine to follow when a payment doesn't show.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink: #1c2230;
+    --paper: #eef0ee;
+    --panel: #ffffff;
+    --navy: #1b2a4a;
+    --amber: #e08a2c;
+    --mint: #2f8f7b;
+    --muted: #616a72;
+    --line: #d9dcd6;
+    --radius: 16px;
+  }
+
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+
+  body{
+    margin:0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a{ color: var(--navy); }
+
+  .wrap{
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- Header / Hero ---------- */
+
+  header.hero{
+    background:
+      radial-gradient(900px 320px at 85% -20%, rgba(224,138,44,0.22), transparent 60%),
+      var(--navy);
+    color: #eef1f6;
+    padding: 60px 0 76px;
+  }
+
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #9fb0cf;
+    margin-bottom: 20px;
+  }
+
+  .eyebrow::before{
+    content:"";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--amber);
+    display:inline-block;
+    box-shadow: 0 0 0 4px rgba(224,138,44,0.25);
+  }
+
+  h1{
+    font-family:'Sora', sans-serif;
+    font-weight: 600;
+    font-size: clamp(30px, 4.6vw, 42px);
+    line-height: 1.2;
+    margin: 0 0 18px;
+    letter-spacing: -0.01em;
+    max-width: 20ch;
+  }
+
+  .hero p.lede{
+    font-size: 17.5px;
+    color: #c3ccdb;
+    max-width: 56ch;
+    margin: 0;
+  }
+
+  /* ---------- Notification toast signature element ---------- */
+
+  .toast{
+    background: var(--panel);
+    border-radius: var(--radius);
+    margin: -44px auto 0;
+    max-width: 460px;
+    box-shadow: 0 20px 44px rgba(27,42,74,0.22);
+    padding: 18px 20px;
+    display:flex;
+    gap: 14px;
+    align-items:flex-start;
+    border: 1px solid var(--line);
+  }
+
+  .toast .badge{
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--mint), #1f6e5c);
+    flex-shrink:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-family:'JetBrains Mono', monospace;
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  .toast .body strong{
+    display:block;
+    font-family:'Sora', sans-serif;
+    font-size: 14.5px;
+    margin-bottom: 3px;
+  }
+
+  .toast .body span{
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .toast .time{
+    margin-left:auto;
+    font-family:'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: #a2a8ad;
+    white-space:nowrap;
+  }
+
+  /* ---------- Article body ---------- */
+
+  main{ padding: 64px 0 40px; }
+
+  main > p:first-of-type{ font-size: 18px; }
+
+  h2{
+    font-family:'Sora', sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    margin: 50px 0 16px;
+    color: var(--navy);
+  }
+
+  main > p, main li{
+    font-size: 16.5px;
+    color: #2c333c;
+  }
+
+  main a{
+    text-decoration-color: rgba(224,138,44,0.6);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    font-weight: 600;
+  }
+
+  main a:hover{ text-decoration-color: var(--amber); }
+
+  ol.steps{
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+    display:grid;
+    gap: 12px;
+  }
+
+  ol.steps li{
+    counter-increment: step;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px 16px 14px 52px;
+    position: relative;
+  }
+
+  ol.steps li::before{
+    content: counter(step);
+    position:absolute;
+    left: 14px;
+    top: 14px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: #fff;
+    font-family:'JetBrains Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  ul.plain{
+    margin: 20px 0 0;
+    padding-left: 20px;
+  }
+
+  ul.plain li{ margin-bottom: 8px; }
+
+  .routine{
+    background: #f4efe4;
+    border-radius: var(--radius);
+    padding: 24px 26px;
+    margin: 24px 0;
+    border: 1px solid #e6dcc3;
+  }
+
+  .routine h3{
+    font-family:'Sora', sans-serif;
+    font-size: 15px;
+    margin: 0 0 14px;
+    color: var(--navy);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .routine ol{
+    margin:0;
+    padding-left: 20px;
+    font-size: 15px;
+  }
+
+  .routine li{ margin-bottom: 8px; }
+
+  /* ---------- Footer ---------- */
+
+  footer{
+    border-top: 1px solid var(--line);
+    padding: 30px 0 60px;
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+
+  footer .wrap{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  footer .mono{
+    font-family:'JetBrains Mono', monospace;
+    font-size: 11.5px;
+    letter-spacing: 0.05em;
+  }
+
+  @media (max-width: 640px){
+    .toast{ margin: -36px 16px 0; }
+    header.hero{ padding: 48px 0 68px; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Payroll & Payday</div>
+    <h1>Understanding WPS Salary Payments and Balance Alerts</h1>
+    <p class="lede">How the Wage Protection System actually works in the UAE, why your balance alerts matter, and the right order of steps to follow when a payment doesn't show.</p>
+  </div>
+</header>
+
+<div class="toast">
+  <div class="badge">✓</div>
+  <div class="body">
+    <strong>Salary Credited</strong>
+    <span>Your account has been updated</span>
+  </div>
+  <div class="time">just now</div>
+</div>
+
+<main class="wrap">
+
+  <p>If you work in the UAE, chances are your salary reaches you through the Wage Protection System, known as WPS. It is the backbone of on-time payroll across the country, but most workers only think about it when something goes wrong. Understanding how it actually works can save you a lot of confusion on payday.</p>
+
+  <h2>What WPS Actually Does</h2>
+  <p>WPS is a government-backed system that requires employers to pay wages through approved banks or exchange houses, on a fixed schedule, in full. It was built to protect workers from delayed or partial payments, which used to be a common complaint before the system was introduced.</p>
+  <p>Every month, your employer submits a payment file to their bank. That file gets processed and distributed to each employee's linked account or salary card. When everything goes smoothly, you will not even notice the process happening. You will just see the funds appear.</p>
+
+  <h2>Why Balance Alerts Matter</h2>
+  <p>Most salary card providers offer some form of alert, whether through SMS, a mobile app notification, or email, when a payment lands. These alerts matter more than people realize. They give you an early signal that your salary has arrived, without needing to actively check anything.</p>
+  <p>If you have not set up alerts, doing a manual <a href="https://khaleejhow.com/lulu-balance-check/">lulu salary enquiry</a> once payday hits is the simplest way to confirm the payment cleared, especially in the first month or two with a new employer or a new card.</p>
+
+  <h2>Setting Up Alerts Correctly</h2>
+  <p>Getting alerts to work reliably usually comes down to three things:</p>
+
+  <ol class="steps">
+    <li><strong>A correctly registered mobile number.</strong> If your number changed and was never updated with the card provider, notifications will not reach you at all.</li>
+    <li><strong>An active mobile app account</strong>, if your provider offers one. Some alerts only fire through the app rather than SMS.</li>
+    <li><strong>Correct email details</strong>, for providers that send payment confirmations by email instead of text message.</li>
+  </ol>
+
+  <p>It is worth checking all three periodically, especially after switching phones or SIM cards. If you are new to salary cards altogether, it helps to read a broader <a href="https://salary-card-guide.patrickft456.workers.dev/">salary card guide</a> covering day-to-day management, not just alerts.</p>
+
+  <h2>What a Missed Alert Usually Means</h2>
+  <p>A missing alert does not always mean a missing payment. Sometimes the notification system itself has a delay, or a temporary technical issue on the provider's side stops the message from sending even though the funds have already landed.</p>
+  <p>Before assuming there is a payroll problem, check your balance directly through the app, ATM, or customer service line. If the balance reflects the new payment, the alert simply failed to send, and there is nothing further to worry about.</p>
+
+  <h2>When to Actually Be Concerned</h2>
+  <p>Real payroll delays usually follow a pattern. If your payday has clearly passed, your balance has not updated through any method, and coworkers under the same employer also report no payment, it is likely a payroll processing issue rather than something wrong with your individual card.</p>
+  <p>In that case, the right first step is contacting your employer's HR or payroll department, since they can confirm whether the WPS file was submitted on time. If they confirm payment was sent but it still is not reflecting, only then does a branch visit or provider support call make sense.</p>
+
+  <div class="routine">
+    <h3>A simple payday routine</h3>
+    <ol>
+      <li>Check for a payment alert on your expected payday.</li>
+      <li>If no alert arrives within a few hours, check your balance manually.</li>
+      <li>If the balance has not updated by the next day, ask a coworker if they were paid.</li>
+      <li>If others were paid and you were not, contact your employer before contacting the card provider.</li>
+    </ol>
+  </div>
+
+  <p>This order matters. Going straight to a branch or provider hotline before confirming with your employer often wastes time, since most delays start on the payroll side, not the card side.</p>
+
+  <h2>Final Thoughts</h2>
+  <p>WPS exists to make salary payments predictable, and for most workers, it does exactly that. The occasional missed alert or slow update is usually harmless. Building a simple habit around checking your balance after payday, and knowing the right order of who to contact when something looks off, keeps the whole process stress-free.</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Payroll and payday guide for UAE residents</span>
+    <span class="mono">UPDATED 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>
